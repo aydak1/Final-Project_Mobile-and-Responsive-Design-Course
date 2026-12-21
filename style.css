@@ -86,7 +86,6 @@ summary:focus-visible {
   color: var(--color-ink);
   text-decoration: none;
 }
-.brand::before { content: ""; width: .75rem; height: .75rem; border-radius: var(--radius-pill); background: var(--color-accent); }
 .site-header nav { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-inline-start: auto; }
 .site-header nav a {
   display: inline-flex;
