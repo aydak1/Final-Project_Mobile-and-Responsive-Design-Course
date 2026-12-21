@@ -4,7 +4,7 @@ A responsive, mobile-first product catalog built with plain HTML and CSS, with a
 
 ## How to view it
 
-Open `index.html` directly in a modern browser. No build step and no packages are needed. The photographs are loaded from `https://picsum.photos`, so an internet connection is needed for the images.
+Open `index.html` directly in a modern browser. No build step, packages or internet connection are needed. The photographs are local copies of product and lifestyle photos from Wikimedia Commons, stored in `images/`. Each product uses a photo that matches its name, with 330w and 1280w candidates.
 
 To preview over a local server:
 
@@ -32,3 +32,4 @@ The card's internal layout does **not** use width media queries. It uses `@conta
 - Screenshots at 360px, 768px and 1440px are in `screenshots/`.
 - The written report is `Final_Project_Report.docx`.
 - The only JavaScript is a short progressive-enhancement block for the filters and Add feedback (cart count and a brief "Added" state). There is no framework. The cart and filter icons are inline SVG, and all other motion is CSS with a `prefers-reduced-motion` fallback.
+- The hero is art-directed: a portrait bag photo below 600px, a rucksack photo from 600px and a wide hiking landscape from 900px.
