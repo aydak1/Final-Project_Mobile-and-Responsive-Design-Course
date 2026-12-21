@@ -31,3 +31,4 @@ The card's internal layout does **not** use width media queries. It uses `@conta
 - Light and dark palettes come from `:root` tokens and `@media (prefers-color-scheme: dark)`.
 - Screenshots at 360px, 768px and 1440px are in `screenshots/`.
 - The written report is `Final_Project_Report.docx`.
+- The only JavaScript is a short progressive-enhancement block for the filters and Add feedback (cart count and a brief "Added" state). There is no framework. The cart and filter icons are inline SVG, and all other motion is CSS with a `prefers-reduced-motion` fallback.

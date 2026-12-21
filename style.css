@@ -98,6 +98,30 @@ summary:focus-visible {
   color: var(--color-muted);
   text-decoration: none;
 }
+.cart-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--target);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  text-decoration: none;
+}
+.cart-link svg { width: 1.25rem; height: 1.25rem; }
+.cart-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.5rem;
+  min-height: 1.5rem;
+  padding: 0 var(--space-1);
+  border-radius: var(--radius-pill);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-size: .8125rem;
+  font-weight: 800;
+}
 
 .hero {
   position: relative;
@@ -109,6 +133,8 @@ summary:focus-visible {
   border-radius: var(--radius);
   overflow: hidden;
   background: linear-gradient(135deg, var(--color-hero), #7c2d12);
+  background-size: 160% 160%;
+  animation: heroGlow 18s ease-in-out infinite alternate;
 }
 .hero picture { position: absolute; inset: 0; }
 .hero-img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -128,7 +154,8 @@ h2 { font-size: var(--font-h2); line-height: 1.15; letter-spacing: var(--trackin
 h3 { line-height: 1.25; letter-spacing: var(--tracking); }
 .section-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-3); margin-block-end: var(--space-4); }
 .filters { border: var(--border) solid var(--color-border); border-radius: var(--radius); background: var(--color-surface); padding: var(--space-2) var(--space-3); box-shadow: var(--shadow); }
-.filters summary { display: flex; align-items: center; min-height: var(--target); font-weight: 700; cursor: pointer; }
+.filters summary { display: flex; align-items: center; gap: var(--space-2); min-height: var(--target); font-weight: 700; cursor: pointer; }
+.filters summary svg { width: 1.125rem; height: 1.125rem; color: var(--color-accent); }
 .filter-list { display: flex; flex-wrap: wrap; gap: var(--space-1); padding-block-start: var(--space-2); }
 .filter {
   min-width: var(--target);
@@ -206,11 +233,24 @@ a, button, summary { touch-action: manipulation; }
   .product-card .media { height: 100%; aspect-ratio: auto; }
 }
 
+.add.is-added { background: var(--color-ink); color: var(--color-bg); }
+.add:active, .filter:active, .cart-link:active { transform: scale(.96); }
+
+@keyframes heroGlow {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
 @media (hover: hover) and (pointer: fine) {
   .product-card { transition: transform .18s ease, box-shadow .18s ease; }
   .product-card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(28, 25, 23, .14); }
-  .add, .filter { transition: transform .15s ease, filter .15s ease; }
-  .add:hover, .filter:hover { filter: brightness(1.06); transform: translateY(-1px); }
+  .add, .filter, .cart-link { transition: transform .15s ease, filter .15s ease, background-color .15s ease; }
+  .add:hover, .filter:hover, .cart-link:hover { filter: brightness(1.06); transform: translateY(-1px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero { animation: none; }
+  .product-card, .add, .filter, .cart-link { transition: none; }
 }
 
 /* Breakpoints come from content: filter row at 640, featured rail and wide crop at 900, calmer cards at 1200. */
