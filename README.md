@@ -1,6 +1,6 @@
 # Northline Supply — final project
 
-A responsive, mobile-first product catalog built with plain HTML and CSS, with a small amount of JavaScript for the category filters.
+A responsive, mobile-first product catalog built with plain HTML and CSS, with a small amount of JavaScript for the category filters. The visual style is a modern editorial look: warm light palette, charcoal ink, orange accent, large headings, rounded image-first cards and a matching dark mode.
 
 ## How to view it
 
