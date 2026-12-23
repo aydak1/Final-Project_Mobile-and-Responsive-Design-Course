@@ -4,7 +4,7 @@ A responsive, mobile-first product catalog built with plain HTML and CSS, with a
 
 ## How to view it
 
-Open `index.html` directly in a modern browser. No build step, packages or internet connection are needed. The photographs are local copies of product and lifestyle photos from Wikimedia Commons, stored in `images/`. Each product uses a photo that matches its name, with 330w and 1280w candidates.
+Open `index.html` directly in a modern browser. No build step, packages or internet connection are needed. The photographs are local copies of product and lifestyle photos collected for this project, stored in `images/`. Each product uses a photo that matches its name, with a 330px card file and a larger candidate for high-density screens.
 
 To preview over a local server:
 
